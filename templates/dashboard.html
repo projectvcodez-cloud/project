@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - EduBot NEET Prep</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1 class="login-title">EduBot Dashboard</h1>
+      <p class="login-subtitle">Welcome, <span id="username"></span>!</p>
+      <h2 class="section-title">Daily Task: NEET 2026 Prep</h2>
+      <div class="progress-bar">
+        <span id="progress-text">0/15 Questions Answered</span>
+        <div id="progress-bar" style="width: 0%;"></div>
+      </div>
+      <div class="subject-buttons">
+        <button onclick="startTask('Physics')" class="subject-button">Physics</button>
+        <button onclick="startTask('Chemistry')" class="subject-button">Chemistry</button>
+        <button onclick="startTask('Biology')" class="subject-button">Biology</button>
+      </div>
+      <div class="doubt-section">
+        <h3 class="section-title">Ask a Doubt</h3>
+        <input type="text" id="doubt-input" placeholder="Ask a NEET-related doubt..." class="input-group">
+        <button onclick="submitDoubt()" class="login-button">Submit Doubt</button>
+        <p id="doubt-response" class="doubt-response"></p>
+      </div>
+      <div class="exam-info">
+        <h3 class="section-title">Exam Tips</h3>
+        <p>Prepare for NEET 2026 with daily tasks, NCERT-based quizzes, and more!</p>
+        <p><a href="https://neet.nta.nic.in">Official NEET Site</a> | <a href="https://ncert.nic.in">NCERT Resources</a></p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

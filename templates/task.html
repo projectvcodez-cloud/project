@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task - EduBot NEET Prep</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1 class="login-title"><span id="subject"></span> Task</h1>
+      <p class="login-subtitle">Read Time: <span id="read-timer">5:00</span></p>
+      <p id="paragraph"></p>
+      <p>NCERT Reference: <a id="ncert-link" href="" target="_blank"></a></p>
+      <h3 class="section-title" id="question"></h3>
+      <form id="quiz-form" class="login-form">
+        <div class="input-group">
+          <input type="radio" name="answer" value="1"><span id="opt1"></span><br>
+          <input type="radio" name="answer" value="2"><span id="opt2"></span><br>
+          <input type="radio" name="answer" value="3"><span id="opt3"></span><br>
+          <input type="radio" name="answer" value="4"><span id="opt4"></span><br>
+        </div>
+        <button type="submit" onclick="submitAnswer()" class="login-button">Submit Answer</button>
+      </form>
+      <button onclick="window.location.href='dashboard.html'" class="login-button">Back to Dashboard</button>
+      <button onclick="window.location.href='results.html'" class="login-button">View Results</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

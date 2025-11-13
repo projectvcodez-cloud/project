@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - EduBot NEET Prep</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1 class="login-title">EduBot</h1>
+      <p class="login-subtitle">Your AI Mentor for NEET 2026 Prep</p>
+      <form id="login-form" class="login-form">
+        <div class="input-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" placeholder="Enter your username" required>
+        </div>
+        <div class="input-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+        <button type="submit" onclick="login()" class="login-button">Login</button>
+      </form>
+      <p class="register-link">New to EduBot? <a href="register.html">Register here</a></p>
+      <div class="exam-info">
+        <p>Prepare for NEET 2026 with daily tasks, NCERT-based quizzes, and more!</p>
+        <p><a href="https://neet.nta.nic.in">Official NEET Site</a></p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

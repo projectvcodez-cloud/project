@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Results - EduBot NEET Prep</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <h1 class="login-title">Quiz Results</h1>
+      <p class="login-subtitle">Your NEET 2026 Prep Performance</p>
+      <div class="results-section">
+        <h3 class="section-title">Total Score: <span id="score">0</span>/60</h3>
+        <p>Physics: <span id="physics-score">0/20</span></p>
+        <p>Chemistry: <span id="chemistry-score">0/20</span></p>
+        <p>Biology: <span id="biology-score">0/20</span></p>
+        <p>Weak Topics: <span id="weak-topics">None</span></p>
+      </div>
+      <canvas id="performance-chart" width="400" height="200"></canvas>
+      <button onclick="window.location.href='dashboard.html'" class="login-button">Back to Dashboard</button>
+      <div class="exam-info">
+        <p>Prepare for NEET 2026 with daily tasks, NCERT-based quizzes, and more!</p>
+        <p><a href="https://neet.nta.nic.in">Official NEET Site</a> | <a href="https://ncert.nic.in">NCERT Resources</a></p>
+      </div>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
